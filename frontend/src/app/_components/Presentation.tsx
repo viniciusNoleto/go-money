@@ -78,14 +78,9 @@ export function Presentation() {
           >
             <Link
               href={ROUTES.presentation}
-              className="flex items-center gap-2.5 text-night-ink"
+              className="text-night-ink"
               aria-label="GoMoney, início"
             >
-              <BrandMark
-                size={34}
-                tone="ivory"
-              />
-
               <BrandWordmark size={26} />
             </Link>
 
@@ -119,7 +114,13 @@ export function Presentation() {
           <main>
             <section className="grid grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)] items-center gap-12 pt-24 pb-30 max-md:grid-cols-1 max-md:pt-16 max-md:pb-24">
               <div>
-                <h1 className="font-serif text-[clamp(72px,10vw,152px)] leading-[0.9] font-normal tracking-[-0.03em] motion-safe:animate-rise">
+                <h1 className="flex items-center gap-[0.12em] font-serif text-[clamp(72px,10vw,152px)] leading-[0.9] font-normal tracking-[-0.03em] motion-safe:animate-rise">
+                  {/* A marca só aparece aqui, do tamanho da letra: em = o font-size do título. */}
+                  <BrandMark
+                    size="0.9em"
+                    tone="ivory"
+                  />
+
                   GoMoney
                 </h1>
 
@@ -228,12 +229,7 @@ export function Presentation() {
                 />
               </div>
 
-              <div className="glass mt-6 flex items-center gap-6 px-8 py-6 text-17 text-night-soft max-sm:flex-col max-sm:items-start max-sm:px-5 max-sm:py-5.5">
-                <BrandMark
-                  size={56}
-                  tone="ivory"
-                />
-
+              <div className="glass mt-6 px-8 py-6 text-17 text-night-soft max-sm:px-5 max-sm:py-5.5">
                 <span>
                   <strong className="font-medium text-night-ink">
                     No meio, um serviço em Go
@@ -246,12 +242,7 @@ export function Presentation() {
           </main>
 
           <footer className="pb-12">
-            <div className="flex items-center gap-5 font-serif text-[clamp(64px,12vw,176px)] leading-[0.9] tracking-[-0.03em]">
-              <BrandMark
-                size={120}
-                tone="ivory"
-              />
-
+            <div className="font-serif text-[clamp(64px,12vw,176px)] leading-[0.9] tracking-[-0.03em]">
               GoMoney
             </div>
 

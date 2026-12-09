@@ -4,8 +4,10 @@
  *
  * Dois tons: `ink` (corpo quase preto, para o papel claro do app) e `ivory`
  * (corpo claro, para o fundo escuro da apresentação).
+ *
+ * `size` em px (número) ou em qualquer unidade CSS (`'0.9em'` acompanha a fonte do pai).
  */
-export function BrandMark({ size = 32, tone = 'ink', title }: { size?: number; tone?: 'ink' | 'ivory'; title?: string }) {
+export function BrandMark({ size = 32, tone = 'ink', title }: { size?: number | string; tone?: 'ink' | 'ivory'; title?: string }) {
   const body = tone === 'ink' ? '#16181d' : '#ece6d6';
   const eye = '#ffffff';
   const pupil = '#16181d';
